@@ -1,6 +1,26 @@
-# Promises, orders, expansion, people and audit
+# The call, promises, orders, expansion, people, audit and news
 
 These say whether growth will continue and whether the figures and the people behind them can be relied on. Each part ends in a judgement, not a list.
+
+## The call transcript
+
+Open it with whatever tool you have for reading a link. Use only the link the TradeIdea result gives, for this company.
+
+- **If the link fails:** BSE moves older files. In the same address, change `AttachLive` to `AttachHis` and try once more.
+- **If it still fails, or you cannot open links:** carry on with the summary. Under "What the data does not show", say that the full transcript was not read, and give the link. The user can attach the PDF. Do not search the web for another copy.
+- **Check it is the right one:** company, quarter and date are on the first page. The latest call can be a quarter behind the results. If so, say which call it is.
+
+Look for these, and skip the rest:
+
+1. **What moved profit:** other income, sale of assets or old loans, one-off costs, optional provisions, tax. Search for "other income", "one-off", "exceptional", "provision".
+2. **Costs:** why they rose, and whether that repeats.
+3. **Targets with a number and a date**, and whether management firmly committed. "Aspirational", or a growth rate simply carried forward, is not a plan. Say so.
+4. **What the plan rests on:** new capacity, the sales it can support, spending so far, start dates, sites that moved.
+5. **Questions avoided.** Name the subject.
+
+Then use it. Take a one-off out of profit, and out of any ratio it flatters, and compare again. For a sales target, add up what the named projects could bring and set that beside what is needed.
+
+Figures from the call are management's words: say "management said". If one differs from the filing, use the filing. Put it in your own words, with at most one short quote.
 
 ## Said and done
 
@@ -61,9 +81,12 @@ No project filings does not mean no expansion: a large company may not announce 
 
 ## Management
 
-**Where:** `get_company_about` view `management`. Use `get_management_changes` only when exits are above zero, for names, dates and reasons.
+**Where:** `get_company_about` view `management`. Use `get_management_changes` for names, dates and reasons when exits are above zero, or when the managing director or finance head started within the last three years.
 
 - **Stability:** exits of the managing director, the finance head and other key people. A finance head or auditor leaving mid-term matters most. Give the reason if one was filed.
+- **Do not trust "zero exits" alone.** The count comes from change filings and can miss a planned handover. If the managing director or finance head started within the last three years, someone else left or the post was new. Write "a new managing director took over on 1 May 2026", never "no exits". If no reason was filed, say that. Do not call it a resignation.
+- One person can appear twice, for example as finance head with no start date and as a director with one. Use the date that is there. If the finance head has no date at all, say the change could not be checked.
+- A start date is for the present post. The person may have worked there for years before.
 - **Who runs it:** how long the managing director has served. Long service is stability, and also a succession question.
 - **Board:** share of independent directors. Listing rules generally ask for half when the chair is an executive or a promoter, and a third otherwise. Below that, say so. State-run companies often fall short because the government makes the appointments.
 - An independent director near ten years is close to the limit.
@@ -84,3 +107,23 @@ No project filings does not mean no expansion: a large company may not announce 
 | `audit_fees` | Only when other services are larger than the audit fee, or the fee jumped |
 
 "Clean opinion for FY26" is a fact. "The accounts are clean" is not something the data can show. If the section is missing, say that the audit report was not available, and suggest reading it.
+
+## Recent news
+
+**Where:** `get_announcements` for the symbol, `days: 90`, which is the longest it covers. If `has_more` is true, fetch one more page.
+
+Most filings are routine. Ignore call schedules, investor meetings, trading-window notices, newspaper adverts, certificates and results the report already covers. Keep only what could change the reading:
+
+| Look for | Put it in |
+|---|---|
+| Fraud, cyber or payment incident, plant shutdown, tax demand, regulator's order | Warning signs |
+| Change of managing director, finance head or auditor; rating upgrade or downgrade | People and audit |
+| Large order, new plant, delay, acquisition, fund raising | Orders and expansion, or cash and debt |
+| Promoter sale, purchase or pledge | Ownership |
+
+- **Give the date**, and say if it came after the results.
+- **Give its size against the company:** a tax demand against a quarter's profit, an order against yearly revenue. If no amount is given, say so.
+- **Summaries are written by a machine and can be wrong.** Use the headline and the filed fields to check. If they disagree, leave the detail out.
+- "No material impact" is the company's claim. Attribute it.
+- A clarification to a media report shows that a report existed, not that it was true.
+- Nothing important: one line, "No major disclosure in the 90 days to {date}". That does not mean nothing happened.

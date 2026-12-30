@@ -12,7 +12,12 @@ Seven smaller skills answer one question each, such as how the latest results we
 
 ## What you need
 
-A free TradeIdea account and an MCP key. Follow the steps at [tradeidea.co.in/mcp](https://tradeidea.co.in/mcp) to connect TradeIdea to Claude or ChatGPT. The skill holds the method. The connection supplies the data.
+A free TradeIdea account. The skill holds the method, and your TradeIdea connection supplies the data.
+
+1. Open **[tradeidea.co.in/mcp](https://tradeidea.co.in/mcp)** and choose **Sign Up Free**. If you already have an account, log in.
+2. Generate your free API key.
+3. Follow the steps on the same page to connect TradeIdea to Claude or ChatGPT.
+4. Install a skill, as shown below, and ask your question.
 
 **Never share your key**, and never paste it into a chat or a skill file.
 
@@ -55,8 +60,9 @@ Only the full company analysis has a ChatGPT version so far. Paste [chatgpt/comp
 
 ## Good to know
 
-- A full analysis uses about 14 to 17 requests, with a pause or two, and the others about three to twelve. The free limit is 10 a minute and 1,000 a month, so analyse one company at a time. If the connection drops, wait a minute and ask it to continue.
+- A full analysis uses about 15 to 18 requests, with a pause or two, and the others about three to twelve. The free limit is 10 a minute and 1,000 a month, so analyse one company at a time. If the connection drops, wait a minute and ask it to continue.
 - Prices are end of day. Results update as companies file.
+- The full analysis also tries to open the company's latest earnings call transcript on the BSE website. If your app cannot open links, the report says so. You can attach the PDF yourself.
 - AI can make mistakes. Check important figures against the company's filing.
 
 ## For maintainers

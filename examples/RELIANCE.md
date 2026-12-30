@@ -2,11 +2,11 @@
 
 *Results: Q2 FY27 (July to September 2026) · Price: ₹1,221 on 29 December 2026 · Market cap: ₹16,65,044 Cr*
 
-> Example report from the `tradeidea-company-analysis` skill, using data fetched on 29 and 30 December 2026. Some call details were read from the transcripts that the data links to. It will go out of date.
+> Example report from the `tradeidea-company-analysis` skill, using data fetched on 29 and 30 December 2026. Some details were read from the call transcripts, company filings and annual report behind the data. It will go out of date.
 
 ## In short
 
-Reliance's 34% profit jump is mostly an oil-market gain. Without refining and chemicals, segment profit grew about 11%. That steadier growth comes from Jio, while retail profit is falling and new projects have yet to earn. The view rests on whether refining margins hold until Jio, retail and new energy can carry the growth.
+Reliance's 34% profit jump is mostly an oil-market gain. Without refining and chemicals, segment profit grew about 11%. That steadier growth comes from Jio, while retail profit is falling and new projects have yet to earn. Since the results, it has also agreed to pay the government ₹16,371 Cr to settle a gas dispute, more than half of one quarter's profit. The view rests on whether refining margins hold until Jio, retail and new energy can carry the growth.
 
 ## What the numbers say
 
@@ -50,7 +50,9 @@ Reliance's 34% profit jump is mostly an oil-market gain. Without refining and ch
 
 ## Warning signs
 
-Cash is tied up for longer: 24 days in FY26 against -8 in FY25. This looks mild, because it came mostly from paying suppliers faster. It was the only warning in Q2 FY27, which does not prove a clean audit.
+**A ₹16,371 Cr settlement came after the results.** On 11 December 2026 Reliance agreed to pay the government to end the KG D6 case, about gas said to have moved into its block from a neighbouring one. That equals 55% of Q2 FY27 net profit, or 41% of the latest half's free cash flow. Half is due in December 2026 and half in April 2027. *The case against:* it is affordable, with ₹1,81,723 Cr of cash in September, and paying it closes Reliance's part of a dispute running since 2016. The company admits no liability. Its partner bp is still negotiating its own share.
+
+**Cash is tied up for longer:** 24 days in FY26 against -8 in FY25. This looks mild, because it came mostly from paying suppliers faster. It was the only automatic warning in Q2 FY27.
 
 ## Management: said and done
 
@@ -69,7 +71,7 @@ Management delivers on Jio, while retail is moving away from its target. On reta
 
 ## People and audit
 
-**Management** is stable, with no managing director or finance head exits recorded in three years. The managing director has served since 1977, so succession matters more than turnover. **Audit:** clean opinion for FY26, with no loan default or fraud reported. Disputed and other possible liabilities are only 0.8% of net worth.
+**Management** is stable, with no managing director or finance head exits recorded in three years. The managing director has served since 1977, so succession matters more than turnover. **Audit:** clean opinion for FY26, with no loan default or fraud reported. But disputes deserve attention: the auditor named litigation as a key matter. The same report put the government's demand at $1.87 billion for Reliance's share, but called this and related gas disputes "remote" and gave no estimate of what it might pay. It settled that December. Our reading: treat its view of other disputes with care.
 
 ## Ownership
 
@@ -102,10 +104,12 @@ The market is not pricing Reliance as a refiner, so these peers fit only part of
 
 - **Better, Q3 FY27:** retail profit above last year's ₹5,340 Cr.
 - **Worse, Q3 FY27:** refining profit near its ₹13,102 Cr average, without a matching rise elsewhere.
+- **Worse, Q3 FY27:** a charge for the gas settlement, which would cut reported profit. Judge the business without it.
 - **Better, Q4 FY27:** ROCE above 9.6%, the September 2025 level.
 
 ## What the data does not show
 
+- **How the settlement will be booked.** The filing does not say how much was already set aside, whether it reduces tax, or which quarter takes the charge.
 - **What is inside "Others".** Money still being built is very different from money earning poorly.
 - **Refining margin per barrel** for the whole company, which would show how far above normal Q2 was.
 

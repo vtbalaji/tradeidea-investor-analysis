@@ -60,7 +60,8 @@ Leave out TradeIdea's overall scores unless the user asks.
 ## Warning signs  <!-- 70 -->
 At most four, most serious first. One or two sentences each: what was found, the
 figure, whether it is new. If one was already explained above, point to it in a few
-words. If none: "No warnings fired in {period}", and that this does not prove a clean
+words. Add any serious event since the results, with its date.
+If none: "No warnings fired in {period}", and that this does not prove a clean
 audit.
 
 ## Management: said and done  <!-- 150 -->
@@ -79,7 +80,7 @@ orders replace the work done, and the direction. Then what that means for growth
 Leave this section out for lenders and insurers.
 
 ## People and audit  <!-- 90 -->
-**Management:** exits, length of service, independence of the board.
+**Management:** exits and recent starters, length of service, independence of the board.
 **Audit:** opinion with its year, any adverse statutory check, disputed amounts
 against net worth, and any rating change. Say what matters. Do not list what is fine
 beyond one sentence.
