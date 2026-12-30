@@ -1,12 +1,29 @@
 # City Union Bank Limited (CUB)
 
-*Results: Q2 FY27 (July to September 2026) · Price: ₹197.99 on 28 December 2026 · Market cap: ₹19,617 Cr*
+*Results: Q2 FY27 (July to September 2026) · Price: ₹193.30 on 29 December 2026 · Market cap: ₹19,152 Cr*
 
-> Unedited test output from the `tradeidea-company-analysis` skill, using data fetched on 29 December 2026. It will go out of date.
+> Example report from the `tradeidea-company-analysis` skill, using data fetched on 29 and 30 December 2026. Some call details were read from the transcripts that the data links to. It will go out of date.
 
 ## In short
 
-City Union Bank is an Indian bank serving retail and corporate customers, with 22 states served. Net profit rose 26.6% in Q2 FY27, on net interest income (interest earned less interest paid) up 30.9%, while bad loans fell. Its main strengths are low running costs and a large capital cushion. The main concern is that loans are growing faster than deposits. The shares also trade well above the industry median multiples.
+City Union Bank lends mainly to small businesses and against gold. Its 27% profit growth overstates the quarter, because a sale of old bad loans added ₹105 Cr to income. Without that sale, and without an optional ₹50 Cr safety provision, profit grew about 14%. Lending income is the real strength, up 31%. The main concern is that running costs jumped, and the sale hid it.
+
+## What the numbers say
+
+**1. The core is growing well, but nearer 14% to 18% than 27%.**
+
+| | Reported growth | Without the one-offs |
+|---|---|---|
+| Operating profit before provisions | 40% | 18% |
+| Net profit | 27% | About 14% |
+
+The bank sold ₹803 Cr of bad loans, almost all already provided for, and booked ₹105 Cr of the proceeds as other income. The second column removes that, and for net profit also adds back the ₹50 Cr provision for "unseen economic uncertainties". *The case against:* recovering old loans is a normal part of this bank's business, so some of it will recur.
+
+**2. Costs are the hidden weak spot.** Cost to income (lower is better) looks excellent at 46.0%. Without the sale income it would be about 50.3%, worse than 49.2% a year earlier. Running costs rose about 16% in one quarter, to ₹562 Cr. *The case against:* Q1 was 45.4% with no such help, so one quarter does not make a trend.
+
+**3. Bad loans are falling, but not mainly because borrowers paid.** Gross NPA fell to 1.44% from 1.73% in one quarter, or by about ₹125 Cr. Recoveries of ₹180 Cr beat new bad loans of ₹175 Cr by only ₹5 Cr. So sales and write-offs must account for nearly all of the fall. Fast lending helps the ratio too: on last year's loan book it would be 1.8%. *The case against:* new bad loans are steady while the book grows 27%, which is a good sign.
+
+**4. The bank has more capital than it is using.** Core capital (CET1) is 20.4% against an industry median of 16.0%. That makes the bank safe, and it also holds return on equity to 13.3%, despite a strong return on assets. Faster lending is how that capital starts to earn.
 
 ## Results
 
@@ -14,107 +31,96 @@ City Union Bank is an Indian bank serving retail and corporate customers, with 2
 |---|---|---|---|
 | Total income | ₹2,442 Cr | ₹1,912 Cr | +27.7% |
 | Net interest income | ₹873 Cr | ₹667 Cr | +30.9% |
+| Other income | ₹350 Cr | ₹259 Cr | +35% |
 | Net profit | ₹416 Cr | ₹329 Cr | +26.6% |
-| Cost to income (lower is better) | 46.0% | 49.2% | -3.2 pp |
+| Cost to income | 46.0% | 49.2% | -3.2 pp |
 
 *pp = percentage points.*
 
-**Why profit moved:** Higher net interest income drove the rise, helped by 26.6% loan growth and a lower cost to income ratio. Bad-loan costs were unusually light: management said recoveries of ₹317 Cr exceeded new bad loans of ₹175 Cr, giving a negative credit cost (the yearly charge for bad loans) for the quarter. Profit still grew more slowly than net interest income. Other income, provisions or tax could explain that gap, but the data does not split them.
+**Why profit moved:** net interest income (interest earned less interest paid) added ₹206 Cr and other income ₹91 Cr. Higher running costs, provisions and tax took back ₹210 Cr.
 
-**Longer view:** Only three full years are held.
-
-| | FY24 | FY25 | FY26 |
-|---|---|---|---|
-| Total income | ₹6,012 Cr | ₹6,732 Cr | ₹7,909 Cr |
-| Net profit | ₹1,016 Cr | ₹1,124 Cr | ₹1,326 Cr |
-
-Profit grew 10.6% in FY25 and 18.0% in FY26.
+**Longer view:** profit grew 10.6% in FY25 and 18.0% in FY26. Only three full years are held.
 
 ## Asset quality, margins and capital
 
-| | Q2 FY27 | Q2 FY26 | Industry median, Q2 FY27 |
+| | Q2 FY27 | Q2 FY26 | Industry median |
 |---|---|---|---|
-| Gross NPA (bad loans, share of all loans) | 1.44% | 2.42% | 1.76% |
+| Gross NPA (bad loans) | 1.44% | 2.42% | 1.76% |
 | Net NPA (after provisions) | 0.48% | 0.90% | 0.35% |
-| Provision coverage (bad loans already provided for) | 67.0% | 63.2% | 75.1% |
-| CET1 (core capital) | 20.4% | 20.7% | 16.0% |
-| Loan growth, year on year | 26.6% | 18.7% | 22.0% |
-| Deposit growth, year on year | 20.7% | 21.1% | 18.4% |
+| Provision coverage | 67.0% | 63.2% | 75.1% |
+| Loan growth | 26.6% | 18.7% | 22.0% |
+| Deposit growth | 20.7% | 21.1% | 18.4% |
 | Loans to deposits | 85.5% | 81.6% | 85.5% |
+| CET1 | 20.4% | 20.7% | 16.0% |
 
-- **Bad loans:** both NPA ratios fell while coverage rose, a healthier mix than falling NPAs alone. Coverage is still below the median.
-- **Margin:** net interest margin was 3.87%, stated by management on the call, against 3.78% in Q1 FY27. Last year's figure is on a different basis, so it is not compared.
-- **Funding:** low-cost current and savings deposits were 27% of the total, also from the call. No earlier figure is held.
-- **Returns:** return on equity was 13.3% and return on assets 1.44% over the 12 months to September 2026. The medians are 12.6% and 1.09%.
+- **Funding is the limit on growth, not capital.** Loans are growing six points faster than deposits. Cheap current and savings deposits are only 27% of the total, as stated on the call.
+- **The bank provides less than its peers.** Management says its loans are secured. New provisioning rules would need about ₹270 Cr more, by its estimate, which is small against equity of ₹11,192 Cr.
 
 ## Warning signs
 
-No warnings fired in Q2 FY27. That does not prove clean accounts or a clean audit opinion, so check the auditor's report in the FY26 annual report. The standard bankruptcy and earnings-manipulation scores do not apply to banks.
+No warnings fired in Q2 FY27. Two later disclosures deserve attention:
+
+- **Payment systems:** the bank reported an unauthorised NEFT transaction on 16 November 2026 and shut its payment gateway. It said core operations were not materially affected. The amount is not in the data.
+- **Tax:** a GST demand was cut to ₹209 Cr from ₹338 Cr in October, still about half a quarter's profit.
 
 ## Management: said and done
 
-On the Q2 FY27 call (dated 28 October 2026, which may be an estimate), management guided to:
+| Target | Said on | So far | Our check |
+|---|---|---|---|
+| Net interest margin of 3.65% to 3.70% | Q1 FY27 call | 3.87%; now 3.85% to 3.95% for Q3 and Q4 | Delivered and raised |
+| New bad loans of ₹700 Cr to ₹750 Cr in FY27 | Q1 FY27 call | ₹370 Cr in the first half | On track |
+| Loan growth 2 to 3 points above the industry | Q2 FY27 call | 4.6 points above the bank median | Ahead |
+| Cost to income of 45% to 47% for FY27 | Q2 FY27 call | 45.7% in the first half, or 47.9% without the sale | Depends on one-off income |
 
-- **Margin:** 3.85% to 3.95% for Q3 and Q4. The same call also has "around 3.7% to 3.75%" with no period given.
-- **Return on assets:** 1.55% plus, and separately an expected move above 1.6%. Management put Q2 at 1.62%. That is a one-quarter figure, not comparable with the 12-month 1.44% above.
-- **Cost to income:** 45% to 47% for FY27.
-- **Loan growth:** 2 to 3 percentage points above the industry.
+Management has been cautious on margin and accurate on bad loans. Costs are the target to watch. Four checks are too few to judge a record.
 
-Of the promises from the Q1 FY27 call, 2 were met and 2 partly met, of 4 checked. A fifth, on margin, was raised from 3.65%–3.70%. Neither "partly met" was a shortfall: cost to income of 46.0% beat the 47% to 48% range, and new bad loans of ₹175 Cr were one quarter's figure against ₹700 to ₹750 Cr, which appears to be a full-year range. This is one call's record, too short to judge reliability.
+## People and audit
+
+**Management** changed this year. R. Vijay Anandh became managing director on 1 May 2026 for three years, and a new executive director joined in November. This leadership has made its targets on only two calls so far. Seven of nine directors are independent.
+
+**Audit:** clean opinion for FY26. Possible liabilities, mostly disputed claims, are 15% of net worth. CARE raised its rating to AA from AA- in December 2026.
 
 ## Ownership
 
-The bank reports no promoter holding and no pledged shares.
-
-| | Dec 2025 | Sep 2026 | Change |
-|---|---|---|---|
-| Foreign institutions | 23.5% | 17.4% | -6.1 pp |
-| Domestic institutions | 40.2% | 48.0% | +7.8 pp |
-| of which mutual funds | 31.2% | 37.3% | +6.1 pp |
-| Public | 36.3% | 34.6% | -1.7 pp |
-
-Small Cap World Fund accounts for much of the foreign fall. It held 4.9% in December 2025 and 3.8% in March 2026, and has not been listed among holders of 1% or more since June. It may still hold a smaller stake. Among mutual funds, Kotak first appears in September 2026 with 1.8%.
+Foreign institutions fell from 23.5% to 17.4% between December 2025 and September 2026, while mutual funds rose from 31.2% to 37.3%. Much of the foreign fall was one holder, Small Cap World Fund, which had 4.9%. The bank has no promoter.
 
 ## Valuation against peers
 
-| Q2 FY27 | CUB | Industry median | Bandhan Bank | J&K Bank | Punjab & Sind Bank |
+| | CUB | Industry median | Bandhan Bank | J&K Bank | Punjab & Sind Bank |
 |---|---|---|---|---|---|
-| P/E (12 months) | 13.2x | 8.6x | 13.0x | 6.4x | 9.1x |
-| P/B | 1.75x | 1.05x | 0.92x | 0.86x | 0.94x |
+| P/E | 12.8 | 8.5 | 12.5 | 6.2 | 9.0 |
+| P/B | 1.71 | 1.05 | 0.88 | 0.83 | 0.92 |
 | Profit growth | 26.6% | 30.6% | 455.8%* | 11.7% | 39.9% |
-| ROA (12 months) | 1.44% | 1.09% | 0.87% | 1.16% | 0.79% |
+| ROA | 1.44% | 1.09% | 0.87% | 1.16% | 0.79% |
+| ROE | 13.3% | 12.6% | 7.0% | 13.5% | 10.3% |
 
-*From a low base: ₹622 Cr against about ₹112 Cr.*
+*\*From a very low base.*
 
-Medians cover 37 to 41 banks. Peers are matched by industry and size and may not compete directly. At about 1.7 times the median P/B, the price seems to assume that above-median returns on assets continue.
+J&K Bank earns the same return on equity at half the price to book. The extra paid for CUB is for safety and for growth still to come: more capital, fewer bad loans and a higher return on assets. It pays off only if the spare capital is lent out without bad loans rising. The market has become less sure: the price has fallen 14.5% since 30 September.
 
 ## Strengths and concerns
 
 | Strengths | But |
 |---|---|
-| Net interest income up 30.9% in Q2 FY27 | Profit grew less, 26.6%, below the 30.6% bank median |
-| Gross NPA down to 1.44% from 2.42% | Recoveries helped, and may not repeat at this level |
-| Cost to income 46.0%, against a 55.8% median | Slightly up from 45.4% in Q1 FY27 |
-| CET1 of 20.4%, against a 16.0% median | Down 0.3 pp in a year of fast loan growth |
+| Net interest income up 31% | Loans are growing faster than deposits |
+| Capital far above peers | It holds down return on equity |
 
 | Concerns | But |
 |---|---|
-| Loans grew 26.6%, deposits 20.7% | Loans to deposits, at 85.5%, only match the median |
-| Provision coverage 67.0%, against a 75.1% median | Up 3.8 pp in a year |
-| P/E and P/B above the medians | Return on assets is also above the median |
+| Costs rose sharply in Q2 | The first half is still inside the target |
+| Bad loans fell mainly through sales and write-offs | New bad loans are not rising |
 
 ## What would change this view
 
-- **Margin below 3.85%** on the Q3 FY27 call: under the low end of management's target.
-- **Gross NPA back above 1.73%**, the Q1 FY27 level, in Q3 FY27 results. A fast-growing loan book makes this worth watching.
-- **Loans to deposits above 85.5%**, the present level and industry median, in Q4 FY27 results. A fall would ease the funding concern.
+- **Worse, Q3 FY27:** cost to income above 47%, the top of management's range, without a loan sale to help.
+- **Worse, Q3 FY27:** new bad loans above ₹195 Cr, the Q1 level.
+- **Better, Q4 FY27:** deposit growth at or above loan growth.
 
 ## What the data does not show
 
-- Quarterly provisions, other income and tax, and a credit cost figure for Q2 FY27.
-- A comparable margin for last year, and earlier current and savings deposit shares.
-- Results before FY24, and ownership before December 2025.
-- Recent company news was not checked.
+- **How new loans will perform.** With the book up 27% in a year, many loans are too young to have gone bad.
+- **The size of the November payment incident.**
+- **Last year's margin on the same basis,** so its yearly change is unknown.
 
 ---
 *Source: TradeIdea (tradeidea.co.in), from exchange filings and earnings calls. For research and education. Not investment advice.*

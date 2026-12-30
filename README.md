@@ -6,7 +6,7 @@ Ask in plain words:
 
 > Full analysis of NRBBEARING
 
-You get a report that says what the figures mean, not only what they are. It covers results by business, why profit moved, cash and debt, warning signs, management's targets tested against results, orders and expansion, people and audit, ownership, peers and valuation. See an example for [a bank](examples/CUB.md) and [a manufacturer](examples/NRBBEARING.md).
+You get a report that says what the figures mean, not only what they are. It covers results by business, why profit moved, cash and debt, warning signs, management's targets tested against results, orders and expansion, people and audit, ownership, peers and valuation. See an example for [a large group](examples/RELIANCE.md), [a bank](examples/CUB.md) and [a manufacturer](examples/NRBBEARING.md).
 
 Seven smaller skills answer one question each, such as how the latest results were or who is buying a share. Install only the ones you want.
 
