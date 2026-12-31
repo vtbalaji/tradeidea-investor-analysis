@@ -25,17 +25,14 @@ Fields that are easy to misread, and what to do with each.
 
 - Filed for September and March only. Check `total_assets_as_of`, `cwip_as_of` and `cwip_carried_forward`.
 - Take the latest debt from `totalDebtCr` in the summary, and compare it with March. Debt can fall over the full year and then rise in the next half.
-- Total debt includes lease liabilities where they are itemised, which starts with the March 2026 balance sheet. Do not call a rise into FY26 new borrowing unless something else supports it.
-- If the two dates differ in whether `lease_liabilities_cr` has an amount, compare without leases: take the amount off the date that has it. Do not list this as a gap.
-- The opposite can happen after March 2026: a later total can leave leases out. If debt falls by much more than free cash flow for the half, do not call it repayment or a strength. Compare `lease_liabilities_cr` in the `quarterly` view. If March has an amount and September is blank, leases were left out: compare debt without leases on both dates, and say that debt to EBITDA and EV/EBITDA look better than they are.
+- Compare debt on matching lease definitions only. Missing lease detail leaves inclusion uncertain. Verify before adjusting either total or attributing a movement to repayment.
 
 ## Growth
 
 - `earnings_growth_qoq` of `1000` or `-100` is a cap from a loss or near-zero base, not a real rate. Use the amounts.
 - One odd year inside a long history does not spoil the rest. A year with no total assets, far below both neighbours, may be the parent company alone: leave out that year, not the whole period.
 - A three- or five-year growth rate depends on its first year. If that year was unusual, say so.
-- **Net profit above EBITDA** means income from outside the business. If it happens in one year, treat that year as a one-off and do not use it as a base. If it happens in most years, other income is regular for this company: say that profit rests on it, and give the amount.
-- **One-off check for a full year**, from `get_annual_metrics`: one-off = profit before tax − (revenue − total expenses + other income). Example: 65,487 − 70,013 = −4,526, a charge of ₹4,526 Cr. A positive result is a gain. It can also hold a share of associates' profit or loss. Do it for both years. A charge in the first year flatters growth, and a charge in the last year understates it.
+- PAT above EBITDA or an annual reconciliation residual warrants investigation. Require evidence before naming an exceptional gain or normalizing earnings.
 - **Banks:** bank revenue before Q4 FY25 may be on a net basis, and gross after that. A sudden jump of three times, or a very high `compoundedGrowth.revenue.ttm`, is a change of definition. Use net profit, net interest income and loan growth instead.
 - Look at the quarter that the **next** results will be compared with. If it was unusually weak or strong, warn that next quarter's growth will look better or worse than the trend.
 - Indian businesses are seasonal. Compare with the same quarter last year first, then the previous quarter.

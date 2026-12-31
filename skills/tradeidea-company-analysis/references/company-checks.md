@@ -18,7 +18,7 @@ Look for these, and skip the rest:
 4. **What the plan rests on:** new capacity, the sales it can support, spending so far, start dates, sites that moved.
 5. **Questions avoided.** Name the subject.
 
-Then use it. Take a one-off out of profit, and out of any ratio it flatters, and compare again. For a sales target, add up what the named projects could bring and set that beside what is needed.
+Then use it. Adjust earnings only for a verified after-tax attributable amount and show both bases. For a sales target, add up what the named projects could bring and set that beside what is needed.
 
 Figures from the call are management's words: say "management said". If one differs from the filing, use the filing. Put it in your own words, with at most one short quote.
 
@@ -55,14 +55,14 @@ For companies that work from orders: capital goods, defence, construction, railw
 Work out:
 
 - **Cover:** order book ÷ last 12 months' revenue, in years.
-- **Replacement:** new orders ÷ revenue for the same months. Below 1 the book is shrinking, and today's growth is using up tomorrow's work.
+- **Replacement:** new orders ÷ revenue for the same months. Use total company-reported inflow and matched execution revenue. Below 1 suggests replacement pressure. Verify against closing backlog.
 - **Direction:** the latest book against March or a year earlier.
 - **Cross-check:** opening book + new orders − revenue should land near the closing book. If it does not, say the figures do not tie.
 
 Traps:
 
-- `opening_cr` equal to `closing_cr` is a copy, not an unchanged book. Take the opening figure from the annual report.
-- Announced wins are part of all orders. Add only wins dated after the latest stated book, and call the total "at least".
+- If opening and closing match, verify both before inferring no change. Take the opening figure from the annual report.
+- Announced wins are part of all orders. Show subsequent wins separately. Execution, cancellations and revisions prevent a mechanical roll-forward.
 - Letters of intent, lowest-bidder positions and pipelines are not orders.
 - Revenue growing fast while the book shrinks is a finding. Put it in "What the numbers say".
 

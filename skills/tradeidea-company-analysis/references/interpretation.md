@@ -33,7 +33,7 @@ Do the sums for each that applies. Keep the three or four with the largest effec
 
 ## Joining facts
 
-One fact is rarely the finding. Look for a chain, such as: unfinished projects are up, finance costs are up faster than debt, returns are down. Together they say the spending is being paid for now and has not started to earn.
+One fact is rarely the finding. Look for a chain, such as: unfinished projects are up, finance costs are up faster than debt, returns are down. Test whether new capacity has begun to earn by checking actual commissioning and utilization.
 
 ## Being honest about inference
 
@@ -43,25 +43,16 @@ One fact is rarely the finding. Look for a chain, such as: unfinished projects a
 - A position is about the business, not about what to do with the shares. No buy, sell or hold, no target price, no predicted profit.
 - If the data really is unremarkable, say so in one line. Do not invent drama.
 
-## Other income in a single quarter
+## Profit reconciliation
 
-No tool lists it, but for ordinary companies it can be worked out from the `quarterly` view:
-
-1. Operating profit = `revenue_cr` × `opm_pct` ÷ 100
-2. Finance costs = `profit_before_tax_cr` ÷ (`interest_coverage` − 1)
-3. Other income and one-offs together = `profit_before_tax_cr` + finance costs − operating profit
-4. Depreciation = `ebitda_cr` − operating profit
-
-Example: 38,613 ÷ 4.553 = 8,481. 38,613 + 8,481 − 41,308 = 5,786. The filing shows 5,793.
-
-Write "about". Use it only when interest cover is between 1.2 and 100 and revenue is above ₹100 Cr. Above 100, finance costs are close to nil: use profit before tax less operating profit. Below 1.2 or for a loss, leave it out. Do not use it for lenders, insurers, brokers, asset managers or holding companies. If a one-off charge was named on the call, the result is rough: say so.
+Compare absolute year-on-year changes for the same reporting basis. Use `get_company_analysis` view `quarterly` and select by end date. Bridge revenue to EBITDA using verified definitions. For each period show **Regulatory and other adjustments** between tax and continuing profit. Read `regulatory_and_other_adjustments_cr` in summary, quarterly or annual. Cross-check it, or calculate it on older responses, as `continuing_profit_cr − (profit_before_tax_cr − tax_expense_cr)` with signed total tax. Require all three values on the same basis. Preserve zero and leave missing inputs unknown. Allow for rounding. Report this as a calculated difference. Name a specific regulatory deferral only with filing evidence. Include it once in the PBT reconciliation. Continuing profit already includes it. Compare the change in adjustments with the change in PAT. Add associates only when excluded from continuing profit. Then check discontinued operations, minority interests and attributable PAT against EPS. Never add current and deferred tax again after total tax. Quantify any remaining unexplained difference after these steps. Check source notes before naming a cause. Similar changes alone cannot establish causation. Never infer interest from a coverage ratio or other income from a margin. Compare core with reported growth as a lead for investigation. Use rupees for loss or tiny bases.
 
 ## Before writing "the data does not show"
 
 List a gap only after trying to close it:
 
-- **Other income or finance costs in one quarter:** work it out as above.
-- **Debt before leases were itemised:** compare borrowings without leases. Take `lease_liabilities_cr` off the periods that have it. Earlier totals usually hold no leases, so the two then compare fairly.
+- **Other income or finance costs in one quarter:** use disclosed amounts only.
+- Compare debt on verified matching lease definitions only.
 - **A year that looks out of line in a long history:** one with no total assets, far below the years on both sides, may be the parent company alone. Leave out that year only. The years on either side can still be compared.
 - **An owner's stake a year ago:** give the change over the filings that do exist, with dates. That is an answer, not a gap.
 - **A sector measure the company does not state:** use the segment margin.

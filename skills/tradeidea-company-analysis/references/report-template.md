@@ -1,3 +1,5 @@
+For a narrow question use only the relevant sections. For a full report put the growth case and downside case side by side, then name the highest-priority check and the result that would reverse the interpretation. Link the evidence beside each material claim.
+
 # Report template
 
 Use these headings in this order. Drop a section only when the whole topic is unavailable, and say so in "What the data does not show". The number after each heading below is its limit in words, tables included. Do not print it.
@@ -33,7 +35,7 @@ net interest income, net profit and cost to income. NBFCs use revenue, net inter
 income, net profit and loan-loss charges. Insurers use net premium, net profit and
 net margin, plus new business premium (life) or combined ratio (general and health).
 
-**Why profit moved:** one short paragraph from step 2.
+**Why profit moved** — Show the signed YoY bridge from PBT through tax, adjustments and remaining items to PAT. State the unresolved amount. Include cash duration, source dates and carry-forward status or dated sector comparisons by reporting scope.
 
 **By business:** two or more segments: a table of segment profit against a
 year earlier, unless it is already above.

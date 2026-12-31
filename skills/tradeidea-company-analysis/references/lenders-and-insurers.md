@@ -2,13 +2,17 @@
 
 Ordinary measures mislead for these companies. Use this page when `entityType` is `BANK`, `NBFC` or `INSURANCE`.
 
+First request view `sector` for the requested period without a KPI filter. Intersect the examples below with returned `available_kpis`, then select up to 12. Compare up to four `peers` on matching definitions and source dates. Distinguish calculated and reported values.
+
 ## Leave out
 
 EBITDA, operating margin, ROCE, free cash flow, current ratio, debt to equity (banks and insurers), working-capital days, Altman Z and Beneish M. They are blank or meaningless here. Do not list them as missing data.
 
 ## Banks
 
-Call `get_company_analysis` with `view: "sector"`, the latest `period`, `limit: 12` (the default returns only 8), and these `kpis`:
+For banks request `get_company_analysis` with `view: "sector"` and an explicit period. For capital comparisons select `cet1_ratio`, `tier1_ratio` and `crar` together. Use only XBRL and earnings-call readings. Translate `source_conflict` as “withheld because the evidence conflicts” and `missing_kpi` as “no eligible value available”. Never substitute figures from validation references, presentations or a different period. Check reasons on each reading and on YoY and QoQ bases. Preserve a valid current value when only its base is blocked. Leave affected differences and rankings blank.
+
+Call `get_company_analysis` with `view: "sector"`, the requested `period`, `limit: 12` (the default returns only 8), and these `kpis`:
 
 ```json
 ["npa_gross_percent", "npa_net_percent", "provision_coverage_ratio",
@@ -23,7 +27,7 @@ Call `get_company_analysis` with `view: "sector"`, the latest `period`, `limit: 
 | Is it earning well? | Net interest margin, net interest income, ROA, ROE |
 | Is funding strong? | CASA, deposit growth against loan growth, loan-to-deposit |
 | Is it efficient? | Cost to income (lower is better) |
-| Is it well capitalised? | CET1 |
+| Is it well capitalised? | CET1, Tier 1 and CRAR in a separate capital query |
 
 - Read two together: loans growing much faster than deposits squeezes funding. Falling NPAs with falling provision coverage is weaker than it looks.
 - Negative operating cash flow normally means the loan book grew.
@@ -33,7 +37,7 @@ Call `get_company_analysis` with `view: "sector"`, the latest `period`, `limit: 
 
 Compare net profit growth with net interest income growth, then look at cost to income, margin, NPAs and credit cost.
 
-- Profit slower than net interest income: other income, running costs, provisions or tax took the difference. Quarterly provisions, tax and other income are not in these views, so name the possible causes as possible and say the data does not split them. First check the `evidence` in guidance `commitments`: management often gives recoveries, new bad loans or credit cost there. Attribute it to management.
+- Profit slower than net interest income: other income, running costs, provisions or tax took the difference. Check quarterly tax and disclosed provisions and other income before attributing the movement. First check the `evidence` in guidance `commitments`: management often gives recoveries, new bad loans or credit cost there. Attribute it to management.
 - `get_annual_metrics` has other income, profit before tax and tax for full years. Use it if the user asks about the year.
 
 ### Checks
