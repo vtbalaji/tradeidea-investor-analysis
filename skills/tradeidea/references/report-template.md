@@ -2,7 +2,7 @@ For a narrow question use only the relevant sections. For a full report put the 
 
 # Report template
 
-Use these headings in this order. Drop a section only when the whole topic is unavailable, and say so in "What the data does not show". The number after each heading below is its limit in words, tables included. Do not print it.
+Use these headings in this order. Use the growth, sector and thesis sections by default. Mark what evidence is unavailable in the relevant section. Condense other sections when the evidence is thin. The number after each heading below is its limit in words, tables included. Do not print it.
 
 ```markdown
 # {Company name} ({SYMBOL})
@@ -15,6 +15,10 @@ one thing the headline hides or that decides the case. Then the main strength,
 the main concern, and what the view rests on. Say in passing what it does.
 Someone who reads only this should know what to think about, not only what
 was reported.
+
+## Future growth and sector conditions  <!-- 430 -->
+
+Show downside, base and upside for the current year using reported results and a matched remaining period. Show the next year's growth drivers and the largest constraint. Give the most material sector tailwind and headwind, how they reach this company, matched peer evidence and the test that would change the view.
 
 ## What the numbers say  <!-- 330 -->
 Three or four findings from step 4, most important first. For each:
@@ -66,7 +70,13 @@ words. Add any serious event since the results, with its date.
 If none: "No warnings fired in {period}", and that this does not prove a clean
 audit.
 
-## Management: said and done  <!-- 150 -->
+## Related-party activity  <!-- 110 -->
+
+Summarize the latest comparable quarter. Give the main change, what drove it, and one question that would matter for the thesis. State missing coverage if applicable. See [related-party insights](related-party-insights.md) for when to fetch detail.
+
+## Management guidance and delivery  <!-- 180 -->
+
+Show the latest explicit outlook, any downside qualifier, and how much is needed in the remaining period. Name the documents and dates checked.
 | Target | Said | So far | Our check |
 |---|---|---|---|
 
@@ -75,7 +85,9 @@ delivered, on track, behind, not mentioned again, cannot be checked. Then one or
 sentences: can this management's targets be relied on, on how many checks, and
 which subject it avoided when asked.
 
-## Orders and expansion  <!-- 130 -->
+## Orders and expansion  <!-- 170 -->
+
+Show original and latest target dates and sources for each material phase. Report commissioning separately from guidance.
 **Orders:** only for companies that work from orders: cover in years, whether new
 orders replace the work done, and the direction. Then what that means for growth.
 **Expansion:** how big, how far along, who pays, and when it should earn.
@@ -90,7 +102,9 @@ beyond one sentence.
 ## Ownership  <!-- 50 -->
 Promoters, foreign and domestic institutions, pledged shares, and their change.
 
-## Valuation against peers  <!-- 130 -->
+## Valuation expectations  <!-- 220 -->
+
+Show the reported and scenario earnings bases and fixed-price growth hurdles at relevant comparison multiples.
 | | {SYMBOL} | Industry median | Peer 1 | Peer 2 | Peer 3 |
 |---|---|---|---|---|---|
 | P/E | | | | | |
@@ -114,14 +128,12 @@ the findings above. No verdict on whether to buy.
 
 Two rows each, in short phrases. Do not repeat a finding in full. "But" holds the evidence that points the other way.
 
-## What would change this view  <!-- 80 -->
-Two or three checks, each with a number and the results it will appear in. Take the
-number from last year, the previous quarter, a peer median or a stated target, and
-say which. Do not invent a threshold, and do not use today's level, which any small
-move would cross.
-Q1 and Q3 results carry no balance sheet or cash flow, so debt and cash checks
-wait for Q2 or Q4. Insurers do report solvency every quarter.
-Example: "Operating margin back above 13%", not "margins improve".
+## Investment thesis tracker  <!-- 150 -->
+
+| Assumption and dated baseline | Next filing or event | Confirming evidence | What would weaken it |
+|---|---|---|---|
+
+State the strongest counterargument and highest priority check. Preserve the original test on later reviews.
 
 ## What the data does not show  <!-- 60 -->
 Only gaps that you tried to close and that would change the reading. Say why

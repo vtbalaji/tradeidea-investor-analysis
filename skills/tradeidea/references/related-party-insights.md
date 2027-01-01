@@ -1,0 +1,17 @@
+# Related-party insights
+
+Use `get_company_analysis` with the company symbol, `view: "related_parties"` and the exact fiscal quarter in the report. Start with the default summary. Pin the same quarter in follow-up calls. Do not substitute an older filing silently. Where the section is absent, say which period was checked and leave amounts blank. A failed unit check blocks monetary claims. Check the period start, end, statement type and disclosed group scope.
+
+## Interpret the summary before fetching detail
+
+- Gross outside-group activity adds absolute transaction values. Use it to identify change and concentration. Separate sales, purchases, financing flows, distributions, capital transactions and dated closing balances. Never describe gross activity as net cash or outstanding exposure. Use an exact-period denominator of matching scope when comparing with revenue, purchases or equity. Never turn missing into zero.
+- Compare matching YoY or QoQ rows only when available. Show the most material change and the driver if supported. A standalone filing may disclose group-wide transactions. Check the entering entity. Named concentrations may split one economic group across names. Read the filed relationship before claiming control or direct promoter involvement.
+- Choose detail only if it can change the report's conclusion, such as a concentrated counterparty with unclear transaction mix, material purchases or lending, a loan mention despite blank classified balances, or a specific approval discrepancy. A large percentage move from a small base or high activity alone is insufficient. If the summary explains the activity and nothing material is unresolved, stop there.
+
+## Targeted drill-down
+
+- For material loan or advance mentions use `rpt_detail: "loans"` even when there are zero classified loan lines. Separate money received, money lent, repayments and closing balances. Match the borrower and lender from the line text. Avoid adding duplicate balances or deriving a balance from gross transactions. Missing rates, maturity or security remain unknown. Reconcile with debt or receivables when needed.
+- If a top counterparty drives concentration and the mix matters, request `rpt_detail: "transactions"` with that counterparty and a small limit. Use an exact transaction type when supported. This mode can include intra-group rows. Apply the relevant scope and avoid summing an incomplete page as the total. Use `counterparties` for targeted named breakdowns and `exceptions` for a specific approval or financing concern. Compare approvals only against matching transaction direction, scope and period. An approval shown on a loan received row cannot establish a limit for a separate repayment. When the extract has no amount, say the amount was unavailable in the extract.
+- Use one focused detail page initially. Page with the same filters only if additional rows resolve the material question. Cite the filing reference, period and line number when available. Treat an approval flag or sparse terms as a question for verification.
+
+Report what changed, who or what drove it, why it matters and the next evidence to check. For illustration, a rise dominated by dividends has different implications from a rise in recurring related purchases. A loan received followed by a repayment gives two gross lines and can leave a small closing balance. Use the actual MCP amounts and dates in reports.

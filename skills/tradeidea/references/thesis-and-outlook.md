@@ -1,0 +1,27 @@
+# Thesis, future growth and sector conditions
+
+Apply these five research methods in every full company report. This reference contains the method needed by the standalone ZIP. Use focused MCP calls and reuse any results already fetched. For narrow questions use the relevant method only.
+
+## 1. Sector conditions and future growth
+
+Get the issuer's industry and material segments from `get_company_about`. Use `get_sector_fundamentals` for the exact industry and its parent sector. Check populations and dates. Compare the issuer with a bounded set of relevant peers from `get_company_analysis` view peers, then use `compare_stocks` view growth with an explicit common period. Exclude the issuer from the matched peer median. State the sample and breadth. Treat mixed reporting dates as context. Where relevant seek a dated demand or supply driver in `list_market_context`, `get_announcement_trends`, `get_sector_order_flow` or `get_sector_expansion`. Use the existing sector KPIs and company call evidence for financial firms. Price momentum alone cannot establish a business tailwind.
+
+For each material tailwind and headwind, show the evidence, exposed company segment or balance-sheet item, how it reaches revenue, margin or cash, when it matters and a measure that would contradict it. Include an offset or reason the same condition could affect peers differently. Distinguish broad demand, company execution and temporary gains. With no measured sector driver, use the same-period comparison and state which mechanism remains open. Avoid treating broad sector medians or a single issuer's outlook as proof of an industry trend.
+
+Show what drives growth in the current financial year and what could sustain it in the next. Anchor the current year with reported year-to-date sales and earnings and the same remaining months last year. Check unusual items on the same basis. Build downside, base and upside from company-specific evidence, such as volume × realization, installed capacity × utilization, or loan balances × spread with credit costs. In a diversified company reconcile segment forecasts, eliminations and unallocated lines. If unit-level data are unavailable, use comparable remaining-period sales and margins as explicit sensitivities. Hold observed results fixed. Disclose assumptions and how each was chosen. Show implied results and YoY changes. Forecast PAT only with an explicit tax and attribution assumption. When data are too thin for defensible amounts, describe directional cases and name the missing input. For the next year give the specific drivers, capacity or funding constraint, and a quantified sensitivity when supported. Avoid extrapolating an unusually strong quarter or treating a sensitivity as guidance.
+
+## 2. Valuation expectations
+
+Confirm the price date and EPS or book basis using `get_price_history` and the latest eligible financials. Use `get_nifty_indices` to check the session when needed. Reconcile trailing earnings, exceptional income, effective taxes and share counts. If exact normalized earnings are unavailable, show reported valuation plus a clearly labelled scenario denominator or pre-tax sensitivity. Never subtract a pre-tax amount from PAT. Compare a small matched peer set and the wider industry when useful. Show the price held constant at two relevant multiples, the required terminal EPS or book per share (price divided by multiple), and the annualized hurdle against a comparable starting denominator over a stated horizon. Discuss whether growth, returns, retention and cash conversion support the hurdle. No target price.
+
+## 3. Management credibility
+
+Use dated call statements and commitments in `get_company_analysis` view guidance, earnings or the latest eligible report. Compare the original and revised statements against a matching outcome. Distinguish a goal, operating outlook and delivery. Leave the outcome open before the deadline. With sparse evidence state what was actually delivered and withhold a hit rate. Check whether the main claims appear in cash or operating metrics. Where an issuer filing is available through the tool or official exchange verification, cite it separately and explain any difference from extracted data.
+
+## 4. Capital cycle and recovery
+
+Use `get_positioning` view expansions for material capacity. Trace announced spending to construction, commissioning, output and earnings. Label gaps if the feed is empty. Align cash capex, net fixed assets, CWIP and source dates. Look at returns and funding. Review operating cash, debt, working capital and margins against the prior comparable period, noting which change is repeatable and what evidence is contrary. For financial firms apply the equivalent funding, asset quality, margins and capital tests. Distinguish your view from any reported turnaround status. Attribute company and industry influences only to the extent the comparison supports.
+
+## 5. Thesis tracker
+
+Give a dated initial thesis unless the user supplies an existing one. For each major assumption record the baseline and scope, what must occur, the next eligible report or event, and the measured outcome that would weaken the view. Track original and revised assumptions separately. Include a counterargument that would matter to an investor. Keep missing evidence open. Use thresholds derived from the issuer's history, disclosures or stated scenario rather than a common cutoff. Return the table in a form the user can reuse in another conversation.

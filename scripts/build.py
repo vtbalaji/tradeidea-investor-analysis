@@ -4,7 +4,7 @@
     python3 scripts/build.py                          check and package
     python3 scripts/build.py --tools PATH/mcp-tools.ts  also check tool names
 
-Standard library only. The zip holds one top-level folder named after the
+Standard library only. The Markdown-only zip holds one top-level folder named after the
 skill, which is the layout Claude's upload expects.
 """
 import argparse
@@ -16,7 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 # Each zip must work alone, so every skill repeats shared/rules.md word for word.
 # The company analysis has its own, longer version.
-OWN_RULES = {"tradeidea-company-analysis"}
+OWN_RULES = {"tradeidea"}
 
 
 def check(skill: Path, tools: set) -> list:
@@ -53,7 +53,9 @@ def package(skill: Path) -> Path:
     out.parent.mkdir(exist_ok=True)
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as archive:
         for path in sorted(skill.rglob("*")):
-            if path.is_file() and not path.name.startswith("."):
+            if path.is_file() and path.suffix == ".md" and not any(
+                part.startswith(".") for part in path.relative_to(skill).parts
+            ):
                 archive.write(path, path.relative_to(skill.parent).as_posix())
     return out
 

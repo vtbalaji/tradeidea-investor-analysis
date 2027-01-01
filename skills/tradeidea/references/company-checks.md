@@ -4,10 +4,10 @@ These say whether growth will continue and whether the figures and the people be
 
 ## The call transcript
 
-Open it with whatever tool you have for reading a link. Use only the link the TradeIdea result gives, for this company.
+Open the linked source first and follow [the guidance and expansion timeline](guidance-timeline.md) for missing or older evidence.
 
 - **If the link fails:** BSE moves older files. In the same address, change `AttachLive` to `AttachHis` and try once more.
-- **If it still fails, or you cannot open links:** carry on with the summary. Under "What the data does not show", say that the full transcript was not read, and give the link. The user can attach the PDF. Do not search the web for another copy.
+- **If it still fails, or you cannot open links:** carry on with the summary. Under "What the data does not show", say that the full transcript was not read, and give the link. Use the official-source fallback in the timeline before deciding a target is unverified.
 - **Check it is the right one:** company, quarter and date are on the first page. The latest call can be a quarter behind the results. If so, say which call it is.
 
 Look for these, and skip the rest:

@@ -1,6 +1,6 @@
 ---
 name: tradeidea-results-review
-description: Reviews the latest quarterly results of one to four Indian listed companies using the TradeIdea MCP tools - what changed in sales, profit and margins against last year, why profit moved, what management said on the call, and whether growth is speeding up or slowing. Use when the user asks about results or earnings, for example "how were TCS results", "review Q2 results of Titan", "why did profit fall this quarter", "compare the latest results of HDFCBANK and ICICIBANK". For a full report on one company use tradeidea-company-analysis instead. Not for US or other foreign stocks.
+description: Reviews the latest quarterly results of one to four Indian listed companies using the TradeIdea MCP tools - what changed in sales, profit and margins against last year, why profit moved, what management said on the call, and whether growth is speeding up or slowing. Use when the user asks about results or earnings, for example "how were TCS results", "review Q2 results of Titan", "why did profit fall this quarter", "compare the latest results of HDFCBANK and ICICIBANK". For a full report on one company use tradeidea instead. Not for US or other foreign stocks.
 ---
 
 # Results review

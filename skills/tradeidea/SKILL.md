@@ -1,6 +1,6 @@
 ---
-name: tradeidea-company-analysis
-description: Full analysis of one Indian listed company (NSE or BSE) using the TradeIdea MCP tools - business, growth and why profit moved, cash, debt, returns, red flags, management guidance and delivery, ownership, pledges, peers and valuation. Handles banks, NBFCs and insurers separately and uses the measures that matter in each sector (IT, realty, pharma, retail, telecom, metals and others). Use when the user asks to analyse, review, research or check an Indian stock or company, for example "full analysis of TATAMOTORS", "is CUB in good shape", "red flags in OLAELEC", "why did Infosys profit fall". Not for US or other foreign stocks, mutual funds, or live trading.
+name: tradeidea
+description: Full analysis of one Indian listed company (NSE or BSE) using the TradeIdea MCP tools - investment thesis, forward growth scenarios, sector tailwinds and headwinds, business and why profit moved, cash, debt, returns, red flags, related-party transactions, management guidance and delivery, ownership, pledges, peers and valuation. Handles banks, NBFCs and insurers separately and uses the measures that matter in each sector (IT, realty, pharma, retail, telecom, metals and others). Use when the user asks to analyse, review, research or check an Indian stock or company, for example "full analysis of TATAMOTORS", "is CUB in good shape", "red flags in OLAELEC", "why did Infosys profit fall". Not for US or other foreign stocks, mutual funds, or live trading.
 ---
 
 # TradeIdea company analysis
@@ -15,7 +15,7 @@ Turn TradeIdea's filed-results data into one clear, checkable report on an India
 
 ## Rules that always apply
 
-1. **Every number comes from a TradeIdea tool result in this conversation**, or from a call transcript that a result links to. Never fill a gap from memory or a web search.
+1. **Every number comes from a TradeIdea tool result in this conversation**, from calculation using dated evidence, or from a source cited with its reporting scope. Use MCP first. Use official exchange or issuer filings to verify material gaps and distinguish supplementary filing evidence. Label scenario assumptions and separate them from facts.
 2. **Every number carries its period** (Q2 FY27, FY26, or a date). Indian fiscal years end in March: FY27 is April 2026 to March 2027, and Q2 is July to September.
 3. **Missing means missing.** A null is not zero, not bad and not good. List it under "What the data does not show".
 4. **Interpretation, not advice.** Say what the figures mean for the business, and take a position on that. No buy, sell or hold, no target price, no position size. Leave out `intrinsicValue` and `grahamNumber`, which read like target prices. If asked "should I buy?", give the strengths, concerns and what to watch, and say the decision is theirs. Do not repeat a tool's own label such as "Overvalued" as a verdict. State the multiple and what it is compared with.
@@ -24,11 +24,11 @@ Turn TradeIdea's filed-results data into one clear, checkable report on an India
 
 ## Choose the research question
 
-Use [investor questions](references/investor-questions.md) to choose the evidence, counterargument and next test. For full reports include the quality check and at least two contrasting perspectives. For narrow requests follow only the relevant path.
+Use [investor questions](references/investor-questions.md) to choose the evidence, counterargument and next test. For a general stock analysis, use [thesis and outlook](references/thesis-and-outlook.md) by default. Apply valuation expectations, thesis tracking, management credibility, capital cycle and turnaround evidence. Cover forward growth and issuer-specific sector conditions even when the evidence only supports directional scenarios. Include the quality check. For narrow requests follow only the relevant path.
 
 ## Step 1: Collect
 
-Reuse matching calls. Budget ten calls per minute or the lower server allowance. Stop on monthly exhaustion or authentication failure. Make **at most four calls at a time**.
+Reuse matching calls. Budget ten calls per minute or the lower server allowance. Stop on monthly exhaustion or authentication failure. Make **at most four calls at a time**. This is a rate limit. Spread the required calls over additional windows and reuse results. Unless the user sets a total limit, do not let a per-minute cap or an illustrative batch size cut required report coverage.
 
 **Batch 1**
 
@@ -39,7 +39,7 @@ Reuse matching calls. Budget ten calls per minute or the lower server allowance.
 | `get_company_analysis` view `cash_flow` | Full years, and each half year with its true period. Skip it if the company is clearly a bank, NBFC or insurer |
 | `get_company_about` | Business, products, exports |
 
-Read `companyInfo.entityType` in the summary. It decides the rest.
+Read `companyInfo.entityType` in the summary. It decides the rest. Before finishing any full report, verify [cash, same-quarter peers and segment evidence](references/report-coverage.md). Schedule those checks as soon as the scope and reporting date are known.
 
 **Batch 2**, as soon as Batch 1 has returned
 
@@ -49,11 +49,12 @@ Read `companyInfo.entityType` in the summary. It decides the rest.
 | `get_company_analysis` view `sector` | Banks, NBFCs and insurers, **instead of** annual metrics. See [references/lenders-and-insurers.md](references/lenders-and-insurers.md) |
 | `get_company_analysis` view `earnings` | `STANDARD` companies. The latest call: sector figures, guidance and the verdict on earlier promises. See [references/sectors.md](references/sectors.md) |
 | `get_company_analysis` view `guidance`, `guidance_detail: "statements"` | Banks, NBFCs and insurers. Not needed after `earnings`. The default summary previews only three statements and can hide a newer target |
+| `get_company_analysis` view `related_parties` | Every full report. Use the default summary for the report quarter. Follow [related-party insights](references/related-party-insights.md) for material follow-up. |
 | `get_shareholding_pattern` view `pattern` | Always. It gives several filings, often four, newest first, so slow changes in promoter stake and pledges are visible |
-| `get_company_analysis` view `peers` | Always |
+| `get_company_analysis` view `peers` | Always. Check peer fit and fetch matched-period readings as needed. |
 | `get_company_about` view `segments` | `STANDARD` companies when `latest_segments` in Batch 1 has two or more rows. Eight quarters of revenue, profit and assets by business. This usually explains the quarter better than anything else |
 
-Batch 2 can be five calls: send four, then the last.
+Split Batch 2 as needed to respect concurrency and pacing.
 
 **Batch 3**, after a pause of one minute. A full report always includes it: see [references/company-checks.md](references/company-checks.md).
 
@@ -81,7 +82,7 @@ Batch 2 can be five calls: send four, then the last.
 
 **If a call hits the limit or the server drops:** stop calling, wait a full minute, then retry once. If it still fails, write the report with what you have and name the missing section. Do not retry in a loop.
 
-**Then open the latest call transcript** if you can read web pages or PDFs. It does not use a TradeIdea request. The link is `sourceUrl` in the `earnings` view, or `source_url` in `guidance`. The tools return only a summary of the call, and the reason profit moved is often only in the full text. See "The call transcript" in [references/company-checks.md](references/company-checks.md).
+**Before drawing a growth or capacity conclusion**, follow [the guidance and expansion timeline](references/guidance-timeline.md). Find the latest management outlook, including Q&A, and the original and revised dates for each material expansion. Follow official links when MCP extracts are incomplete. State which sources could not be checked.
 
 ## Step 2: Explain why profit moved
 
@@ -119,7 +120,7 @@ A list of correct figures is not an analysis. If a finding could be written by s
 
 ## Step 5: Write
 
-Follow [references/report-template.md](references/report-template.md), including its length limits and its "How to write it" part. The whole report is at most 1,600 words including tables. Shorter is better if nothing important is lost. The reader is an investor, not an accountant, and has not seen the tool results.
+Follow [references/report-template.md](references/report-template.md), including its length limits and its "How to write it" part. Allow up to 2,200 words including tables for a full report. Protect space for the thesis, growth cases, sector context and valuation hurdles. Shorter is better if nothing important is lost. The reader is an investor, not an accountant, and has not seen the tool results.
 
 ## Step 6: Check before sending
 
@@ -128,6 +129,7 @@ Follow [references/report-template.md](references/report-template.md), including
 - [ ] Our own readings are marked as ours, with the strongest case against them
 - [ ] Each table is followed by, or follows, a sentence that says what to see in it
 - [ ] Each numeric target was tested against results so far, not only quoted
+- [ ] Related-party activity has a dated summary, a material insight or coverage note, and only the detail needed to explain it
 - [ ] Orders, expansion, management and audit each end in a judgement, or are named as missing
 - [ ] Every item under "What the data does not show" was tried first
 - [ ] The transcript was opened, or the report says it could not be
@@ -135,13 +137,19 @@ Follow [references/report-template.md](references/report-template.md), including
 - [ ] "No exits" was checked against the managing director's and finance head's start dates
 - [ ] Every figure matches a tool result or the linked transcript, or is worked out from them, and has its period
 - [ ] ₹ crore throughout, and percentage points for changes in ratios
-- [ ] Every guidance target matches the full statements, with the period it covers
-- [ ] Peer comparisons use the same quarter
+- [ ] Latest guidance includes explicit targets, downside qualifiers, and source dates
+- [ ] Material expansions show original and revised dates for the same phase, with commissioning evidence or its absence
+- [ ] Cash and borrowings use dated same-scope balances, with cash distinguished from deposits and restricted balances
+- [ ] Peer comparisons use the same quarter and state the eligible sample
+- [ ] Material segment profits match the subject quarter or explicitly show which filing was unavailable
 - [ ] The last four quarters were checked for one unusual profit before quoting the P/E, ROE or ROA
 - [ ] Sector figures are marked as stated on the call, with unit and period
 - [ ] Each concern has evidence, and each strength has a "but"
 - [ ] "What would change this view" has numbers, and names the results they will appear in
-- [ ] No advice, target price or prediction
+- [ ] The forward cases preserve actual results and separate assumptions, management guidance and dated facts
+- [ ] Tailwinds and headwinds explain exposure, earnings or cash impact and the next check
+- [ ] The valuation hurdle, recovery evidence and dated thesis checkpoints are present
+- [ ] No advice or target price
 - [ ] Debt and cash include the latest half year, not only the full year (not for lenders and insurers)
 - [ ] Price date and results period are stated
 - [ ] No figure or point is explained twice, and each section is within its limit
